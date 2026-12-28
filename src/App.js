@@ -12,7 +12,7 @@ import './App.css';
 import { Container } from './styles';
 
 // One deployment serves both projects, and the address decides which one shows:
-// birddiz.mixlit.io is Bird/Diz, and everything else is Open Source.
+// birddiz.alongmirewriter.com is Bird/Diz, and everything else is Open Source.
 // The old alongmirewriter.com paths are redirected in vercel.json.
 const isBirdDiz = window.location.hostname.startsWith('birddiz.');
 

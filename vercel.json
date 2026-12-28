@@ -19,12 +19,12 @@
     },
     {
       "source": "/opensource/:path*",
-      "destination": "https://opensource.mixlit.io/:path*",
+      "destination": "https://opensource.alongmirewriter.com/:path*",
       "permanent": false
     },
     {
       "source": "/birddiz/:path*",
-      "destination": "https://birddiz.mixlit.io/:path*",
+      "destination": "https://birddiz.alongmirewriter.com/:path*",
       "permanent": false
     }
   ]
