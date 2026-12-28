@@ -1,37 +1,34 @@
-import { Route } from 'react-router-dom';
+import { Redirect, Route } from 'react-router-dom';
 
 import Source from './utils/Source';
 
-import Home from './Home/Home';
+import BirdDiz from './BirdDiz';
 import OpenSource from './OpenSource';
 
-import data, { birdDiz } from './data';
+import data from './data';
 
 import './App.css';
 
 import { Container } from './styles';
 
+// One deployment serves both projects, and the address decides which one shows:
+// birddiz.mixlit.io is Bird/Diz, and everything else is Open Source.
+// The old alongmirewriter.com paths are redirected in vercel.json.
+const isBirdDiz = window.location.hostname.startsWith('birddiz.');
+
 function App() {
+  if (isBirdDiz) {
+    return <BirdDiz />;
+  }
+
   const sources = data.map(src => {
     return (new Source(src));
   });
 
   return (<Container>
-    <Route exact path= "/" render={()=>{
-      window.location.href = 'https://alongmirewriter.squarespace.com/';
-    }}/>
-{/* 
-    <Route exact path= "/">
-        <Home />
-    </Route> */}
-
-    <Route exact path= "/birddiz/:id" render={(e)=>{
-      window.location.href = birdDiz.citations[parseInt(e.match.params.id) -1].url;
-    }}/>
-    
-    <Route exact path= "/opensource" render={()=>{
-      window.location.href = 'https://radiatorpress.org/product/open-source-by-warren-longmire/';
-    }}/>
+    <Route exact path="/">
+      <Redirect to="/footnote/1" />
+    </Route>
 
     {
       sources.map(src => <Route key={src.id} path={src.getRoute()} render={

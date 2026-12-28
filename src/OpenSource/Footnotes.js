@@ -14,14 +14,14 @@ const Footnotes = ({sectionsList})=> {
     {
       sectionsList.map(section=> {
         return(<FootnoteSection background={section.background}>
-          <a onClick={handleSectionClick} href={encodeURI(`/opensource/${section.title.toLowerCase().replaceAll(" ", "_")}`)}>
+          <a onClick={handleSectionClick} href={encodeURI(`/${section.title.toLowerCase().replaceAll(" ", "_")}`)}>
             <h3>{section.title}</h3>
           </a>
           <ul>
             {
               section.footnotes.map(footnote => {
                 if (!footnote.sectionHeading ) {
-                  return(<li><a href={`/opensource/footnote/${footnote.id}`}>{`${footnote.id}. ${footnote.title}`}</a></li>);  
+                  return(<li><a href={`/footnote/${footnote.id}`}>{`${footnote.id}. ${footnote.title}`}</a></li>);  
                 }
 
                 return <span></span>
