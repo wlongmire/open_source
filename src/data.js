@@ -2496,7 +2496,7 @@ const data = [
     title: "Hooptee",
     section: 1,
     sectionHeading: true,
-    baseRoute: "/opensource/hooptee",
+    baseRoute: "/hooptee",
     attributionInfo: {
       poem: "",
       page: null,
@@ -2528,7 +2528,7 @@ const data = [
   {
     id: 47,
     title: "AutoImmune",
-    baseRoute: "/opensource/autoimmune",
+    baseRoute: "/autoimmune",
     section: 2,
     sectionHeading: true,
     attributionInfo: {
@@ -2562,7 +2562,7 @@ const data = [
   {
     id: 48,
     title: "A Strange Place For Snow",
-    baseRoute: "/opensource/a_strange_place_for_snow",
+    baseRoute: "/a_strange_place_for_snow",
     section: 3,
     sectionHeading: true,
     attributionInfo: {
@@ -2596,7 +2596,7 @@ const data = [
   {
     id: 49,
     title: "No One Knows What They're Doing At Microsoft",
-    baseRoute: "/opensource/no_one_knows_what_they_are_doing_at_microsoft",
+    baseRoute: "/no_one_knows_what_they_are_doing_at_microsoft",
     section: 4,
     sectionHeading: true,
     attributionInfo: {
@@ -2631,7 +2631,7 @@ const data = [
   {
     id: 50,
     title: "Basic Income Experiment",
-    baseRoute: "/opensource/basic_income_experiment",
+    baseRoute: "/basic_income_experiment",
     section: 5,
     sectionHeading: true,
     attributionInfo: {
@@ -2666,25 +2666,25 @@ const data = [
   {
     id: 51,
     title: "Insta Poem 1: Objectified",
-    baseRoute: "/opensource/1",
+    baseRoute: "/1",
     url: "https://www.youtube.com/watch?v=F-xLBNYxdlk" //"https://www.youtube.com/watch_popup?v=F-xLBNYxdlk"
   },
   {
     id: 52,
     title: "Insta Poem 2: How to be white",
-    baseRoute: "/opensource/2",
+    baseRoute: "/2",
     url: "https://youtu.be/oH4MGvIRQS0" //"https://www.youtube.com/watch_popup?v=F-xLBNYxdlk"
   },
   {
     id: 53,
     title: "Insta Poem 3: Open Source",
-    baseRoute: "/opensource/3",
+    baseRoute: "/3",
     url: "https://youtu.be/u-eJcozEgTI" //"https://www.youtube.com/watch_popup?v=F-xLBNYxdlk"
   },
   {
     id: 54,
     title: "Insta Poem 4: Meditations of Photo Of Historic Railwomen",
-    baseRoute: "/opensource/4",
+    baseRoute: "/4",
     url: "https://youtu.be/oiHkgEPtS5A" //"https://www.youtube.com/watch_popup?v=F-xLBNYxdlk"
   }
 ];
@@ -2726,7 +2726,7 @@ export const birdDiz = {
     {
       id:1,
       section: "Prelude",
-      title: "Swing to Bop (1941) By Charlie Christain",
+      title: "Swing to Bop (1941) By Charlie Christian",
       url: "https://www.youtube.com/watch?v=Ce9Jtl9D6FQ"
     },
     {

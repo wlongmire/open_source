@@ -12,7 +12,7 @@ class Source {
   }
 
   getRoot = () => {
-    return `/opensource/footnote/`;
+    return `/footnote/`;
   }
 
   getURL = () => {

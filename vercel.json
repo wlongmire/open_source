@@ -1,0 +1,31 @@
+{
+  "redirects": [
+    {
+      "source": "/",
+      "has": [{ "type": "host", "value": "alongmirewriter.com" }],
+      "destination": "https://alongmirewriter.squarespace.com/",
+      "permanent": false
+    },
+    {
+      "source": "/",
+      "has": [{ "type": "host", "value": "www.alongmirewriter.com" }],
+      "destination": "https://alongmirewriter.squarespace.com/",
+      "permanent": false
+    },
+    {
+      "source": "/opensource",
+      "destination": "https://radiatorpress.org/product/open-source-by-warren-longmire/",
+      "permanent": false
+    },
+    {
+      "source": "/opensource/:path*",
+      "destination": "https://opensource.alongmirewriter.com/:path*",
+      "permanent": false
+    },
+    {
+      "source": "/birddiz/:path*",
+      "destination": "https://birddiz.alongmirewriter.com/:path*",
+      "permanent": false
+    }
+  ]
+}
